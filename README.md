@@ -17,8 +17,12 @@
 
 ## Experience
 
+- 👨‍💻 **Technical Engineering Manager**\
+📆 2026 - present\
+📍 **carwow**, London, UK
+
 - 👨‍💻 **Tech Lead**\
-📆 2021 - present\
+📆 2021 - 2026\
 📍 **carwow**, London, UK
   
 - 👨‍💻 **Senior Engineer**\
